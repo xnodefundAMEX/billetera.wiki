@@ -1,6 +1,6 @@
 Welcome to the billetera xnodefund wiki!
 
-[Wallet xnodefund](https://xnodefundamex.github.io/billetera/)
+https://xnodefundamex.github.io/billetera/
 
 Update 2.0
 
